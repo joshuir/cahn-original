@@ -1,0 +1,21 @@
+# Supabase CLI config for the CAHN CRM.
+project_id = "bqeaazdsuykkhclpmnbm"
+
+[api]
+schemas = ["public"]
+extra_search_path = ["public", "extensions"]
+
+[db]
+major_version = 15
+
+[functions.admin-users]
+verify_jwt = true
+
+[functions.ics]
+verify_jwt = false
+
+[functions.sitemap]
+verify_jwt = false
+
+[functions.import-media]
+verify_jwt = false
