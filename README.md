@@ -1,4 +1,6 @@
-# CAHN — website & CMS
+# CAHN — website & CMS (earlier build)
+
+> This version was never published. CAHN's current website is a separate project. See [CLAUDE.md](CLAUDE.md) for the state of each branch.
 
 The Caribbean & African Health Network website, rebuilt as one Next.js app with the **Payload CMS** built in (admin at `/admin`), storing everything in **Supabase Postgres** and deploying to **Vercel**.
 

@@ -2,7 +2,7 @@
   "name": "cahn-original",
   "version": "1.0.0",
   "private": true,
-  "description": "Caribbean & African Health Network \u2014 website and CMS (Next.js + Payload + Supabase Postgres)",
+  "description": "Caribbean & African Health Network — website and CMS (Next.js + Payload + Supabase Postgres)",
   "type": "module",
   "scripts": {
     "dev": "next dev",
@@ -12,7 +12,8 @@
     "generate:types": "payload generate:types",
     "generate:importmap": "payload generate:importmap",
     "seed": "payload run src/seed/index.ts",
-    "ci": "payload migrate && next build"
+    "ci": "payload migrate && next build",
+    "typecheck": "tsc --noEmit"
   },
   "engines": {
     "node": ">=20.9.0"
@@ -43,5 +44,8 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.2.0",
     "typescript": "^5.9.0"
+  },
+  "overrides": {
+    "dompurify": "^3.5.2"
   }
 }
